@@ -1,0 +1,29 @@
+{
+  "name": "@lucid-agents/counterparty-risk",
+  "version": "0.1.0",
+  "description": "Counterparty Risk Graph Intelligence API - on-chain risk scoring, exposure path analysis, and entity clustering",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "bun run --watch src/index.ts",
+    "start": "bun run src/index.ts",
+    "build": "tsup",
+    "test": "bun test",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@lucid-agents/core": "workspace:*",
+    "@lucid-agents/hono": "workspace:*",
+    "@lucid-agents/http": "workspace:*",
+    "@lucid-agents/payments": "workspace:*",
+    "@lucid-agents/wallet": "workspace:*",
+    "hono": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "typescript": "catalog:",
+    "tsup": "catalog:",
+    "bun-types": "latest",
+    "@lucid-agents/eslint-config": "workspace:*"
+  }
+}
